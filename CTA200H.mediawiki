@@ -1,5 +1,5 @@
 
-This course is for summer undergraduates performing research in astrophysics at University of Toronto.  The goal is to provide training to give students skills to help be successful with the computation aspects of their summer research program.
+This course is for summer undergraduates performing research in astrophysics at University of Toronto.  The goal is to provide training to help students be successful with the computation aspects of their summer research program.
 
 ===Logistics===
 The course will run every afternoon from '''1:30pm to 5:30pm''', from '''Tuesday May 3''' to '''Friday May 13'''.
