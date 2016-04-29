@@ -10,7 +10,8 @@ Location: '''MP 257''' -- computer lab on the 2nd floor of the physics building.
 ===Instructors===
 *Course coordinator: Alex van Engelen -- engelen at cita utoronto ca
 *Tutorial TA: Heather Fong -- hfong at cita utoronto ca
-*Lecturers: 
+*Lecturers:
+**Alex van Engelen -- engelen at cita utoronto ca 
 **Claire Xu -- xyu at cita utoronto ca
 **Mike Nolta -- mike at nolta net
 **Niels Oppermann -- niels at cita utoronto ca
