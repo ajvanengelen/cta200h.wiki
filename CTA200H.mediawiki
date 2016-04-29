@@ -19,7 +19,7 @@ Location: '''MP 257''' -- computer lab on the 2nd floor of the physics building.
 
 
 ==Timetable==
-This is a (preliminary) list of dates and topics for the course.
+This is a list of dates and topics for the course. (Preliminary -- subject to change.) 
 
 {| class="wikitable"
 |-
