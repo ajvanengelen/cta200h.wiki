@@ -19,7 +19,7 @@ Location: '''MP 257''' -- computer lab on the 2nd floor of the physics building.
 **Dan Tamayo -- dtamayo at cita utoronto ca
 
 
-==Timetable==
+===Timetable===
 This is a list of dates and topics for the course. (Preliminary -- subject to change.) 
 
 {| class="wikitable"
@@ -65,3 +65,5 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 |Machine Learning
 |-
 
+===Homeworks===
+In the first week students will work on a homework problem set related to the first week's lectures.  For the second week they will work on a week-long project that will be closely related to the research they do for the rest of the summer.  They will hand in their results for this project at the end of the course.
