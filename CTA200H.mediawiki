@@ -54,7 +54,7 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 |-
 |7. Weds May 11
 |Alex
-|Time series / Power Spectrum Analysis
+|Time series / Fourier Transforms
 |-
 |8. Thurs May 12
 |Joel
