@@ -42,7 +42,7 @@ The same commands also work on your personal computer. You just need to install 
 
 On the `cosmoN` desktop open a terminal and do the following:
 
-```
+```bash
 /cita/local/bin/passwd
 # enter old password
 # enter new password and confirm
