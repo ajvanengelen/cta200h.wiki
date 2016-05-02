@@ -67,3 +67,6 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 
 ===Homeworks===
 In the first week students will work on a homework problem set related to the first week's lectures.  For the second week they will work on a week-long project that will be closely related to the research they do for the rest of the summer.  They will hand in their results for this project at the end of the course.
+
+===Using the System===
+See [[this page]] on how to use the computing resources.
