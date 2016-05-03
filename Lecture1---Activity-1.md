@@ -161,7 +161,7 @@ The first push.
 
 ```bash
 cd ~/repos/gauss2d.git
-
+```
 
 Next task: Edit the C and Python source code files. Add a program description to both files.
 
