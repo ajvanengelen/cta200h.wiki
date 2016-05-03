@@ -30,7 +30,7 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 |-
 |1. Tues May 3
 |Claire (brief intro by Alex)
-|Scientific computing workflow in Linux
+|[[Lecture 1 |Scientific computing workflow in Linux]]
 |-
 |2. Weds May 4
 |Alex
