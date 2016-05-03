@@ -16,7 +16,7 @@ make install
 
 Find the webpage of the library with a web search
 
-[https://www.eso.org/sci/software/eclipse/qfits/]()
+https://www.eso.org/sci/software/eclipse/qfits/
 
 According to the description, qfits is a C library for FITS files.
 
