@@ -209,7 +209,7 @@ We did not do `git add` yet, so this change is "unstaged". To discard all change
 If you have already staged the change with `git add`, revert with the following
 
 ```bash
-git reset --hard
+git checkout -f master
 git clean -fd
 ```
 
