@@ -103,4 +103,4 @@ Remove the installation files but leave the source tar ball.
 
 `rm -rf /mnt/scratch-lustre/$USER/src/qfits-6.2.0`
 
-Suggestion: Instead of defining various paths in `.bashrc`, define your own environment module following the instruction on the CITA wiki [http://wiki.cita.utoronto.ca/mediawiki/index.php/Personal_Environment_Modules]()
+Suggestion: Instead of defining various paths in `.bashrc`, define your own environment module following the instruction on the CITA wiki http://wiki.cita.utoronto.ca/mediawiki/index.php/Personal_Environment_Modules
