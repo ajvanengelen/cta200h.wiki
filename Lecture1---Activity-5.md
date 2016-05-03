@@ -1,4 +1,10 @@
-## Task: Set up a Python virtual environment
+## Set up a Python virtual environment
+
+> Hi,
+
+> Please set up a virtual environment for you next Python project. 
+
+> Chris T.A.
 
 If your research heavily uses python code and depends on many python
 modules, using virtual environment is highly recommended as without it
