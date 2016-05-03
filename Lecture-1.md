@@ -8,3 +8,4 @@ This session aims to get students up to speed with working under Linux environme
 - [Email 3](Lecture1 - Activity 3), install QFITS library
 - [Email 4](Lecture1 - Activity 4), pip install Python module
 - [Email 5](Lecture1 - Activity 5), Python virtual environment
+- [Guided exercise](Lecture 1 - Guided Exercise), more on commands, input in shell
