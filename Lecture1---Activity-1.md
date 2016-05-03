@@ -103,7 +103,7 @@ specify all options:
     - Try `./gauss2d -xdim 100 -ydim 50 | ./plot.py`
     - `./gauss2d -xsigma 30 | ./plot.py`
     - Have a look at the program, the number of points is `xdim * ydim`. Even `xdim = 1000, ydim = 1000` gives one million points to plot in Python, this takes a lot of resources.
-        - Process management: `top`, `Ctrzl-Z`, `bg`, `fg`, `ps aux`, `kill -9 [pid]`
+        - Process management: `top`, `Ctrl-z`, `bg`, `fg`, `ps aux`, `kill -9 [pid]`
 
 ### Source code: editing and git repository
 
