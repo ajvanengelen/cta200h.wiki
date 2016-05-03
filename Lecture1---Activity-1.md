@@ -115,6 +115,13 @@ specify all options:
     - Add a description to the Python script `""" This script ... """`
     - Change "xsigma" and "yxigma" to "xdev" and "ydev" with search replace in vim or with sed.
 
+Some global settings for git.
+
+```bash
+git config --global user.name "Claire"
+git config --global user.email myemail@utoronto.ca
+```
+
 Set up a central location to host remote git repositories for all projects. We'll have it in the home directory.
 
 ```bash
@@ -138,14 +145,6 @@ Add source code files to keep track of. First local commit.
 git add gauss2d.cc Makefile plot.py .gitignore
 git status
 git commit -m "Working 2D Gaussian array generation code and plotting script"
-```
-
-The output message asks us to set name and email for the commit messages. This only needs to be done once.
-
-```bash
-git config --global user.name "Claire"
-git config --global user.email myemail@utoronto.ca
-git commit --amend --author='Your Name <you@example.com>
 ```
 
 Specify remote repository then confirm in the config file
