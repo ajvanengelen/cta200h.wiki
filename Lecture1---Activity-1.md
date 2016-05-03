@@ -145,6 +145,7 @@ Add source code files to keep track of. First local commit.
 git add gauss2d.cc Makefile plot.py .gitignore
 git status
 git commit -m "Working 2D Gaussian array generation code and plotting script"
+git log
 ```
 
 Specify remote repository then confirm in the config file
@@ -241,6 +242,12 @@ Push recent commits to central repo.
 
 ```bash
 git push
+```
+
+Format the git log
+
+```bash
+git log --stat --pretty=fuller --decorate
 ```
 
 GUI to view repo history
