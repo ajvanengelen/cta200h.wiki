@@ -64,7 +64,7 @@ name of the source code.
 
 Find the Eigen3 homepage
 
-[http://eigen.tuxfamily.org/index.php?title=Main_Page]()
+http://eigen.tuxfamily.org/index.php?title=Main_Page
 
 Decide on the build and installation path:
 
