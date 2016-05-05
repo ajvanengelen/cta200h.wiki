@@ -15,7 +15,7 @@ Location: '''MP 257''' -- computer lab on the 2nd floor of the physics building.
 **Claire Xu -- xyu at cita utoronto ca
 **Mike Nolta -- mike at nolta net
 **Niels Oppermann -- niels at cita utoronto ca
-**Joel Meyers -- meyers at cita utoronto ca
+**Joel Meyers -- jmeyers at cita utoronto ca
 **Dan Tamayo -- dtamayo at cita utoronto ca
 
 
@@ -57,12 +57,12 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 |Fourier Methods
 |-
 |8. Thurs May 12
-|Joel
-|Symbolic Computation
-|-
-|9. Fri May 10
 |Dan
 |Machine Learning
+|-
+|9. Fri May 13
+|Joel
+|Symbolic Computation
 |-
 
 ===Homeworks===
