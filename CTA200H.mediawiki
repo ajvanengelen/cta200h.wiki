@@ -68,7 +68,7 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 ===Homeworks===
 In the first week students will work on a homework problem set related to the first week's lectures.  For the second week they will work on a week-long project that will be closely related to the research they do for the rest of the summer.  They will hand in their results for this project at the end of the course.
 
-The first problem set can be found [[here|https://github.com/ajvanengelen/cta200h/blob/master/problemset1/problemset1.pdf]]  ** The due date has been moved to 1:30pm on Tuesday May 10 **
+The first problem set can be found [[here|https://github.com/ajvanengelen/cta200h/blob/master/problemset1/problemset1.pdf]]  '''The due date has been moved to 1:30pm on Tuesday May 10'''
 
 ===Using the System===
 See [[Login Info|this page]] on how to use the computing resources.
