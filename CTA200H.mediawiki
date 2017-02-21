@@ -34,35 +34,35 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 |-
 |2. Weds May 4
 |Alex
-|Language intro example: python
+|[https://github.com/ajvanengelen/cta200h/tree/master/lecture2 Language intro example: python] 
 |-
 |3. Thurs May 5
 |Alex
-|Intro to Numerical Computing
+|[https://github.com/ajvanengelen/cta200h/tree/master/lecture3  Intro to Numerical Computing]
 |-
 |4. Fri May 6
 |Mike
-|High-performance Computing (Scinet)
+|[https://github.com/ajvanengelen/cta200h/tree/master/lecture4 High-performance Computing (Scinet)]
 |-
 |5. Mon May 9
 |Alex
-|Statistics and Data Analysis Tools
+|[https://github.com/ajvanengelen/cta200h/tree/master/lecture5 Statistics and Data Analysis Tools]
 |-
 |6. Tues May 10
 |Niels
-|Monte Carlo Methods
+|[https://github.com/ajvanengelen/cta200h/tree/master/lecture6 Monte Carlo Methods]
 |-
 |7. Weds May 11
 |Alex
-|Fourier Methods
+|[https://github.com/ajvanengelen/cta200h/tree/master/lecture7 Fourier Methods]
 |-
 |8. Thurs May 12
 |Dan
-|Machine Learning
+|[https://github.com/ajvanengelen/cta200h/tree/master/lecture8 Machine Learning]
 |-
 |9. Fri May 13
 |Joel
-|Symbolic Computation
+|[https://github.com/ajvanengelen/cta200h/tree/master/lecture9 Symbolic Computation]
 |-
 
 ===Homeworks===
